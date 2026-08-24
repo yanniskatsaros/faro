@@ -1,3 +1,5 @@
+
+
 <p align="left">
   <img width=40% src="https://raw.githubusercontent.com/yanniskatsaros/faro/master/docs/faro.svg?sanitize=true">
 </p>
@@ -18,7 +20,7 @@ from faro import Database
 db = Database('transportation')
 ```
 
-To add tables to the in-memory database, simply specify the name of the file. Supported file types include: `csv`, `json`, and `xlsx`. `add_table` inserts the contents of a file into a new table within the database. It can automatically detect the filetype and parse the file contents accordingly. In this example we load two different tables, one in `csv` format, and the other in `json` format.
+To add tables to the database, simply specify the name of the file. Supported file types include: `csv`, `json`, and `xlsx`. `add_table` inserts the contents of a file into a new table within the database. It can automatically detect the filetype and parse the file contents accordingly. In this example we load two different tables, one in `csv` format, and the other in `json` format.
 ```python
 db.add_table('cars.json', name='cars')
 db.add_table('airports.csv', name='airports')
